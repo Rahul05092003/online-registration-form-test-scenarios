@@ -1,0 +1,108 @@
+ID,Component,Test Scenario
+TS-001,First Name,Verify that the 'First Name' text field accepts 4 alphabets.
+TS-002,First Name,Verify that the 'First Name' text field accepts 10 alphabets.
+TS-003,First Name,Verify that the 'First Name' text field accepts uppercase alphabets.
+TS-004,First Name,Verify that the 'First Name' text field accepts lowercase alphabets.
+TS-005,First Name,Verify that the 'First Name' text field displays an asterisk (*) symbol.
+TS-006,First Name,Verify that the 'First Name' text field displays the placeholder 'First Name'.
+TS-007,First Name,Verify that the 'First Name' text field hides the placeholder once the user enters data.
+TS-008,First Name,Verify that the 'First Name' text field shows a proper error message when invalid data is entered.
+TS-009,First Name,Verify that the 'First Name' text field does not accept a blank value.
+TS-010,First Name,Verify that the 'First Name' text field does not accept other languages.
+TS-011,First Name,Verify that the 'First Name' text field does not accept special symbols.
+TS-012,First Name,Verify that the 'First Name' text field does not accept 3 alphabets.
+TS-013,First Name,Verify that the 'First Name' text field does not accept 11 alphabets.
+TS-014,First Name,Verify that the 'First Name' text field does not accept numbers.
+TS-015,First Name,Verify that the 'First Name' text field does not accept emojis.
+TS-016,First Name,Verify that the 'First Name' text field does not accept alphanumeric input (2 lowercase and 2 uppercase alphabets).
+TS-017,First Name,Verify that the 'First Name' text field accepts a valid name by copy-paste.
+TS-018,Last Name,Verify that the 'Last Name' text field accepts 4 alphabets.
+TS-019,Last Name,Verify that the 'Last Name' text field accepts 10 alphabets.
+TS-020,Last Name,Verify that the 'Last Name' text field accepts uppercase alphabets.
+TS-021,Last Name,Verify that the 'Last Name' text field accepts lowercase alphabets.
+TS-022,Last Name,Verify that the 'Last Name' text field displays the placeholder 'Last Name'.
+TS-023,Last Name,Verify that the 'Last Name' text field accepts only alphabets.
+TS-024,Last Name,Verify that the 'Last Name' text field accepts a valid name by copy-paste.
+TS-025,Last Name,Verify that the 'Last Name' text field accepts lowercase alphabets.
+TS-026,Last Name,Verify that the 'Last Name' text field accepts uppercase alphabets.
+TS-027,Last Name,Verify that the 'Last Name' text field accepts a blank value.
+TS-028,Last Name,Verify that the 'Last Name' text field does not accept other languages.
+TS-029,Last Name,Verify that the 'Last Name' text field does not accept special characters.
+TS-030,Last Name,Verify that the 'Last Name' text field does not accept 3 alphabets.
+TS-031,Last Name,Verify that the 'Last Name' text field does not accept 11 alphabets.
+TS-032,Last Name,Verify that the 'Last Name' text field does not accept numbers.
+TS-033,Last Name,Verify that the 'Last Name' text field does not accept emojis.
+TS-034,Last Name,Verify that the 'Last Name' text field accepts 2 lowercase and 2 uppercase alphabets.
+TS-035,User Name,Verify that the 'User Name' text field accepts 6 characters.
+TS-036,User Name,Verify that the 'User Name' text field accepts 20 characters.
+TS-037,User Name,Verify that the 'User Name' text field displays an asterisk (*) symbol.
+TS-038,User Name,Verify that the 'User Name' text field displays the placeholder 'Enter User Name'.
+TS-039,User Name,Verify that the 'User Name' text field accepts uppercase alphabets.
+TS-040,User Name,Verify that the 'User Name' text field accepts lowercase alphabets.
+TS-041,User Name,"Verify that the 'User Name' text field accepts 3 alphabets, 3 numbers and 3 special characters."
+TS-042,User Name,Verify that the 'User Name' text field accepts a value with only alphabets.
+TS-043,User Name,Verify that the 'User Name' text field accepts a value with only numbers.
+TS-044,User Name,Verify that the 'User Name' text field accepts special characters.
+TS-045,User Name,Verify that the 'User Name' text field hides the placeholder once the user enters data.
+TS-046,User Name,Verify that the 'User Name' text field accepts a valid User Name by copy-paste.
+TS-047,User Name,Verify that the 'User Name' text field does not accept 5 characters.
+TS-048,User Name,Verify that the 'User Name' text field does not accept 21 characters.
+TS-049,User Name,Verify that the 'User Name' text field does not accept a blank value.
+TS-050,User Name,Verify that the 'User Name' text field does not accept other languages.
+TS-051,User Name,Verify that the 'User Name' text field does not accept emojis.
+TS-052,User Name,"Verify that the 'User Name' text field does not accept 1 alphabet, 1 number and 1 special character."
+TS-053,User Name,Verify that the 'User Name' text field shows a proper error message when invalid data is entered.
+TS-054,Email,Verify that the 'Email' text field accepts a valid email address.
+TS-055,Email,Verify that the 'Email' text field accepts a valid email address with only alphabets.
+TS-056,Email,Verify that the 'Email' text field accepts a valid email address with only numbers.
+TS-057,Email,Verify that the 'Email' text field accepts a valid alphanumeric email address.
+TS-058,Email,Verify that the 'Email' text field displays an asterisk (*) symbol.
+TS-059,Email,Verify that the 'Email' text field displays the placeholder 'Email'.
+TS-060,Email,Verify that the 'Email' text field accepts valid email addresses with different domains.
+TS-061,Email,"Verify that the 'Email' text field accepts valid email addresses ending in .in, .ac.in, .org, etc.."
+TS-062,Email,Verify that the 'Email' text field accepts an email address containing an underscore.
+TS-063,Email,Verify that the 'Email' text field accepts a valid email address consisting of characters.
+TS-064,Email,Verify that the 'Email' text field accepts a valid email address by copy-paste.
+TS-065,Email,Verify that the 'Email' text field accepts a valid email address with uppercase and lowercase letters.
+TS-066,Email,Verify that the 'Email' text field does not accept an invalid email address and shows a proper error message.
+TS-067,Email,Verify that the 'Email' text field does not accept an email address without the @ symbol.
+TS-068,Email,Verify that the 'Email' text field shows a validation message when left blank and the form is submitted.
+TS-069,Email,Verify that the 'Email' text field does not accept an email address without a username.
+TS-070,Email,Verify that the 'Email' text field does not accept an email address starting with a dot.
+TS-071,Email,Verify that the 'Email' text field does not accept an email address with only special characters.
+TS-072,Email,Verify that the 'Email' text field does not accept special characters in the domain.
+TS-073,Address,Verify that the 'Address' text area accepts up to 2000 characters.
+TS-074,Address,Verify that the 'Address' text area accepts alphabets.
+TS-075,Address,Verify that the 'Address' text area accepts numbers.
+TS-076,Address,Verify that the 'Address' text area accepts alphanumeric input.
+TS-077,Address,Verify that the 'Address' text area accepts special characters.
+TS-078,Address,Verify that the 'Address' text area accepts emojis.
+TS-079,Address,Verify that the 'Address' text area displays the placeholder 'Address'.
+TS-080,Address,Verify that the 'Address' text area hides the placeholder when invalid data is entered.
+TS-081,Address,Verify that the 'Address' text area accepts a blank value.
+TS-082,Address,Verify that the 'Address' text area does not accept 2001 characters.
+TS-083,Address,Verify that the 'Address' text area accepts other languages.
+TS-084,Address,Verify that the 'Address' text area accepts a valid address by copy-paste.
+TS-085,Address,Verify that the 'Address' text area displays a scroll bar when more than 9 lines of data are entered.
+TS-086,Mobile Number,Verify that the 'Mobile Number' text field accepts 13 digits.
+TS-087,Mobile Number,Verify that the 'Mobile Number' text field accepts 10 digits.
+TS-088,Mobile Number,Verify that the 'Mobile Number' text field accepts only digits.
+TS-089,Mobile Number,Verify that the 'Mobile Number' text field accepts a valid mobile number by copy-paste.
+TS-090,Mobile Number,Verify that the 'Mobile Number' text field does not accept alphanumeric input.
+TS-091,Mobile Number,Verify that the 'Mobile Number' text field does not accept special characters.
+TS-092,Mobile Number,Verify that the 'Mobile Number' text field does not accept emojis.
+TS-093,Mobile Number,Verify that the 'Mobile Number' text field does not accept other languages.
+TS-094,Mobile Number,Verify that the 'Mobile Number' text field does not accept 14 digits.
+TS-095,Mobile Number,Verify that the 'Mobile Number' text field does not accept 9 digits.
+TS-096,Mobile Number,Verify that the 'Mobile Number' text field accepts a blank value.
+TS-097,Select City,Verify that the 'Select City' dropdown accepts a blank selection.
+TS-098,Select City,Verify that the 'Select City' dropdown displays the cities when the user clicks the widget.
+TS-099,Select City,Verify that the 'Select City' dropdown opens the list on click.
+TS-100,Select City,Verify that the 'Select City' dropdown allows only one city to be selected at a time.
+TS-101,Select City,Verify that the 'Select City' dropdown displays a scroll bar.
+TS-102,Select City,Verify that the 'Select City' dropdown shows 'Bengaluru' as the first option.
+TS-103,Select City,Verify that the 'Select City' dropdown shows 'Mumbai' as the second option.
+TS-104,Select City,Verify that the 'Select City' dropdown shows 'Chennai' as the third option.
+TS-105,Select City,Verify that the 'Select City' dropdown shows 'Pune' as the fourth option.
+TS-106,Select City,"Verify that the 'Select City' dropdown lists the options in the order Bengaluru, Mumbai, Chennai, Pune."
+TS-107,Select City,Verify that the 'Select City' dropdown displays a proper placeholder.
